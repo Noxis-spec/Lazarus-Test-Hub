@@ -341,7 +341,7 @@ local Window = Rayfield:CreateWindow({
     LoadingTitle = "Lazarus Test Hub",
     LoadingSubtitle = "by Noxis-spec",
     Theme = "Default",
-    ToggleUIKeybind = "Insert",
+    ToggleUIKeybind = Enum.KeyCode.Insert, -- Исправлено на Enum
     DisableRayfieldPrompts = true,
     ConfigurationSaving = { Enabled = false }
 })
